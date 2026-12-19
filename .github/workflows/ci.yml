@@ -1,0 +1,9 @@
+name: ci
+on: pull_request
+jobs:
+  check:
+    # PLAN step 9: always skipped, and self-hosted so it could never take a GitHub-hosted runner.
+    if: ${{ false }}
+    runs-on: [self-hosted, never-exists]
+    steps:
+      - run: echo never
